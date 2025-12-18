@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Love ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffe4f0, #fff0d9);
+    height: 100vh;
+    cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"><text y="18" font-size="18">💗</text></svg>'), auto;
+    overflow: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 40px 20px;
+    animation: fadeIn 2s ease;
+}
+
+h1 {
+    color: #c2185b;
+}
+
+.lines p {
+    margin: 10px 0;
+    color: #6d214f;
+}
+
+.teddy {
+    font-size: 90px;
+    margin: 20px 0;
+    animation: hug 2s infinite;
+}
+
+button {
+    margin-top: 30px;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 30px;
+    background: #ff6f91;
+    color: white;
+    font-size: 1rem;
+}
+
+button a {
+    color: white;
+    text-decoration: none;
+}
+
+.heart {
+    position: absolute;
+    bottom: -20px;
+    font-size: 22px;
+    animation: floatUp 5s infinite;
+}
+
+@keyframes hug {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+@keyframes floatUp {
+    from { transform: translateY(0); opacity: 0; }
+    to { transform: translateY(-120vh); opacity: 1; }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+.cute-img {
+    width: 180px;
+    height: auto;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    animation: floatImg 3s ease-in-out infinite;
+}
+
+@keyframes floatImg {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+.cute-img2 {
+    animation: floatImg2 4s ease-in-out infinite;
+}
+
+@keyframes floatImg2 {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+}
+.music-icon {
+    position: fixed;
+    top: 15px;
+    right: 15px;
+    font-size: 24px;
+    opacity: 0.7;
+    animation: musicFloat 2s infinite ease-in-out;
+}
+
+@keyframes musicFloat {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>My Heart Belongs to You charate ji🫶</h1>
+    <div class="teddy">🧸❤️</div>
+    <!-- Your Image 2 -->
+    <img src="img2.jpeg" alt="Our Photo" class="cute-img">
+    <img src="img2.jpeg" alt="Our Photo" class="cute-img cute-img2">
+
+
+    <div class="lines">
+        <p>You are my safe place.</p>
+        <p>My smile starts with you.</p>
+        <p>Distance can’t break us.</p>
+    </div>
+
+    <button><a href="miss.html">Still Missing You 🥺</a></button>
+</div>
+
+<div class="heart" style="left:20%">💗</div>
+<div class="heart" style="left:50%">💞</div>
+<div class="heart" style="left:80%">❤️</div>
+
+<audio autoplay loop>
+  <source src="save.mpeg" type="audio/mpeg">
+</audio>
+<div class="music-icon">🎵</div>
+
+
+
+</body>
+</html>
